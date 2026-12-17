@@ -1,6 +1,6 @@
 # Doğuş Üniversitesi Bilgisayar Laboratuvarı Ekipman ve Arıza Takip Sistemi
 
-Doğuş Üniversitesi Meslek Yüksekokulu Bilgisayar Programcılığı kapsamında hazırlanmış, laboratuvar ekipmanlarını, arıza bildirimlerini ve bakım işlemlerini takip etmeye yönelik bir **MySQL veritabanı projesidir**.
+Doğuş Üniversitesi kapsamında hazırlanmış, laboratuvar ekipmanlarını, arıza bildirimlerini ve bakım işlemlerini takip etmeye yönelik bir **MySQL veritabanı projesidir**.
 
 ## Projenin amacı
 
