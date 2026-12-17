@@ -47,8 +47,8 @@ Laboratuvarlarda hangi ekipmanın bulunduğunu, ekipmanın durumunu, arıza kay�
 
 ## Ekip katkıları
 
-- **Devrim Aydemir** — Proje ekibi
-- **Halil Emre Arslan** — Proje yönetimi, yazılım geliştirme ve sunum
+- **Halil Emre Arslan** — Proje yönetimi
+- **Devrim Aydemir** — Yazılım geliştirme ve sunum
 
 ## Teknoloji
 
